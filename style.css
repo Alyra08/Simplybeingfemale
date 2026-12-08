@@ -1703,3 +1703,13 @@ main figure figcaption { color: var(--sbf-red-deep); }
 .quote-banner-title .punch { color: var(--sbf-red); }
 .quote-banner-copy { color: var(--sbf-ink); font-size: 20px; font-weight: 600; }
 .section.quote-banner-wrap { background-size: 960px 110px, 960px 110px; padding-block: clamp(120px, 10vw, 140px); }
+/* 2026-12-08 fuller confetti (owner: "update the image"): dense bright bands at the edges,
+   plus a pale scatter across the whole section in the light tints, which the red quote
+   (3.3:1 large) and charcoal copy (7.7:1) still read clearly over. */
+.section.quote-banner-wrap {
+  background-image: url("assets/imagery/confetti-band.svg"), url("assets/imagery/confetti-band-bottom.svg"), url("assets/imagery/confetti-scatter.svg");
+  background-repeat: repeat-x, repeat-x, repeat;
+  background-position: left top, left bottom, center;
+  background-size: 960px 130px, 960px 130px, 520px 420px;
+  padding-block: clamp(140px, 11vw, 160px);
+}
