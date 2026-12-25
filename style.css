@@ -1700,3 +1700,29 @@ h1, h2, h3, .type-cover-num, .statement-big { font-variant-numeric: lining-nums;
   .quote-banner-title .punch { font-size: 31px; }
 }
 @media (max-width: 359px) { .quote-banner { grid-template-columns: minmax(0, 1fr); } .quote-banner-btn { padding: 0 14px; font-size: 20px; } }
+
+/* HERO CONFETTI (owner, 2026-12-25): the confetti behind the founder runs the
+   full width of the hero. #F4DBDB is the exact, flat background of the photo
+   file, so its edges disappear; the photo keeps its place but loses the arch.
+   If the photo is ever swapped, re-sample this colour. */
+.hero-giant-wrap { --hero-ground: #F4DBDB; background: var(--hero-ground) url("assets/imagery/confetti-hero.svg?v=3") left top / 1512px 1008px; }
+.hero-photo.photo-mask.arch {
+  border-radius: 0;
+  background: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 60px), linear-gradient(180deg, transparent, #000 10px);
+  mask-image: linear-gradient(90deg, transparent, #000 60px), linear-gradient(180deg, transparent, #000 10px);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+/* A clear patch behind the small taglines so no confetti sits under them */
+.hero-side.left, .hero-side.right { background: var(--hero-ground); box-shadow: 0 0 14px 12px var(--hero-ground); }
+@media (min-width: 761px) { .hero-photo.photo-mask.arch { align-self: end; } .hero-side.right { padding-bottom: 0; margin-bottom: clamp(40px, 5vw, 80px); } }
+@media (max-width: 760px) {
+  /* Taglines first, photo at the base of the hero, so its crop meets the section edge */
+  .hero-giant-wrap { grid-template-columns: minmax(0, 1fr); }
+  .hero-side { grid-column: 1; padding-top: 0; }
+  .hero-side.left { grid-row: 2; margin-top: 44px; }
+  .hero-side.right { grid-row: 3; margin-top: 10px; padding-bottom: 0; }
+  .hero-photo.photo-mask.arch { --s: min(107vw, 453px); grid-area: 4 / 1; justify-self: center; width: var(--s); height: var(--s); aspect-ratio: auto; margin: 20px 0 0; }
+}
+@media (min-width: 424px) and (max-width: 760px) { .hero-photo.photo-mask.arch { justify-self: end; margin-right: calc(-1 * var(--gutter-page)); } }
