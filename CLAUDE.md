@@ -88,7 +88,23 @@ explicitly does NOT want burgundy.
   (walk text nodes, compare to nearest opaque background) passed on every
   page. Re-run it after colour changes.
 
-## PALETTE v3 (2026-11-21, CURRENT; supersedes Poster Pink notes below)
+## BRAND STYLE GUIDE V2 COLOURS (Dec 2026, CURRENT; supersedes every palette note below)
+Source: the owner's SBF_Brand_Style_Guide_V2.pdf (OneDrive/Simply Being
+Female/Brand Assets). Tokens in style.css :root: --lipstick-red #BC0007,
+--poster-pink #FAC6D4, --fierce-pink #EB417B, --coral #FC9389, --vermilion
+#ED4C3C, --sunshine #F6DC4B, each with a -light tone, plus --deep-ink #3B2A30
+and --charcoal #5E5857. The old --sbf-* names are aliases. Page is white,
+poster pink for poster sections. Every button turns deep ink on hover;
+secondaries are a light tone, or white on a coloured ground (set through
+--btn-bg / --btn-main-bg on the container).
+Rules: small white text only on lipstick red and deep ink; nothing under 24px
+on fierce pink or vermilion; lipstick red on poster pink 24px+ only; deep ink
+on coral and sunshine; no two brights touching.
+NOT yet applied from V2 (owner asked for colours only): Cormorant Garamond
+SemiBold headlines, uppercase h1/h2, Montserrat body, Anton 24px block buttons
+with 14px corners.
+
+## PALETTE v3 (2026-11-21, superseded)
 Owner-supplied: Signal Red #FD0019, Hot Pink #FF006C, Rose #FEA0AE,
 Tangerine #FB6526, "with very light tones". Lights carry the page: blush
 #FFECEF canvas (`--sbf-cream`/`--sbf-blush`), shell #FFF9FA (`--sbf-paper`),

@@ -33,52 +33,62 @@
      Poster pink canvas #F2C4CB, logo red #D20D1A, vermilion #EF3B24 for display type on white,
      tangerine #FF8A3D for blocks (deep ink text only), no burgundy. Legacy token names kept and
      re-pointed so existing rules follow. White text only on red. */
-  --sbf-vermilion: #FF006C;  /* display type on white (3.9, large only) */
-  --sbf-orange-text: #E0480F; /* orange words on white (4.1, large only) */
-  --sbf-ink-deep: #2A1A1D;   /* text on tangerine (7.1) */
+  /* === BRAND STYLE GUIDE V2 (Dec 2026) palette. Older names are aliases; use these ===
+     Each colour has an original and a light tone. White is the page; charcoal is
+     reading text; deep ink is emphasis, hover and focus. */
+  --lipstick-red: #BC0007;  --lipstick-red-light: #F2CCCD;
+  --poster-pink: #FAC6D4;   --poster-pink-light: #FDE8EE;
+  --fierce-pink: #EB417B;   --fierce-pink-light: #FBD5E2;
+  --coral: #FC9389;         --coral-light: #FEDFDC;
+  --vermilion: #ED4C3C;     --vermilion-light: #FBD4D0;
+  --sunshine: #F6DC4B;      --sunshine-light: #FCF3C2;
+  --deep-ink: #3B2A30;      --charcoal: #5E5857;
+  --sbf-vermilion: #ED4C3C;
+  --sbf-orange-text: #ED4C3C;
+  --sbf-ink-deep: #3B2A30;
   /* 2026-11-21 PALETTE v3 (owner-supplied): Signal Red #FD0019, Hot Pink #FF006C, Rose #FEA0AE,
      Tangerine #FB6526, plus very light tints. Brights are colour fields and large type only
      (white on them is 3.0-4.05). Small text and buttons on red use Deep Red #C80014 (white 6.06). */
-  --sbf-hot: #FF006C;
-  --sbf-rose: #FEA0AE;
-  --sbf-ink-hot: #1A0D10;    /* small text on hot pink (4.93) */
+  --sbf-hot: #EB417B;
+  --sbf-rose: #FAC6D4;
+  --sbf-ink-hot: #3B2A30;
   /* Colour system 2026-11-21 additions (see the brand style guide) */
-  --sbf-fierce: #FF006C;     /* fierce pink: white text 5.1 */
-  --sbf-neon: #FEA0AE;       /* neon pink: deep ink text only (5.3) */
-  --sbf-mist: #FFE0E3;       /* pink mist: alternate light sections */
-  --sbf-peach: #FEE0D4;      /* cards, chips */
-  --sbf-peach-cream: #FFF6F2;
-  --sbf-salmon: #FFCCD1;
-  --sbf-sorbet: #FFF0F1;
-  --sbf-butter: #FFE0ED;     /* flower centres only */
-  --sbf-red: #FD0019;        /* Crimson apple — signature (~ logo red) */
-  --sbf-red-deep: #C80014;   /* Scarlet — hover; red text on pale pink */
-  --sbf-red-bright: #FD0019; /* 2026-11-21: was raspberry #D81A51; now lipstick red (colour system has one red) */
-  --sbf-cherry: #D20D1A;     /* alias of red */
-  --sbf-raspberry: #C80014;  /* Scarlet — bold block (white text 6.4) */
+  --sbf-fierce: #EB417B;
+  --sbf-neon: #FC9389;
+  --sbf-mist: #FDE8EE;
+  --sbf-peach: #FEDFDC;
+  --sbf-peach-cream: #FEDFDC;
+  --sbf-salmon: #FBD4D0;
+  --sbf-sorbet: #F2CCCD;
+  --sbf-butter: #FBD5E2;
+  --sbf-red: #BC0007;
+  --sbf-red-deep: #BC0007;
+  --sbf-red-bright: #BC0007;
+  --sbf-cherry: #BC0007;
+  --sbf-raspberry: #BC0007;
 
-  --sbf-berry: #2A1A1D;      /* deep strawberry (strawberry at 48%) — high-contrast block: white 10.4, pale pink 7.1 */
-  --sbf-pink: #FF006C;       /* Strawberry — blocks and accents (ink text 4.7) */
-  --sbf-pink-deep: #C80014;  /* dark strawberry (strawberry's hue, deepened) — hover on pink, pink text on white; white text 5.5 */
-  --sbf-candy: #FFE0E3;      /* pale strawberry — big words on reds */
-  --sbf-bubblegum: #FF006C;  /* Rose blush — highlight words on white (4.3) */
-  --sbf-blush: #FFECEF;      /* pale pink sections — half the tint of #FCEDEE (owner: "at least half lighter") */
-  --sbf-petal: #FFE0E3;      /* pale strawberry — giant hero lettering, photo placeholders */
-  --sbf-blush-deep: #FFE0E3; /* pink mist: hover on blush */
-  --sbf-cotton: #FFE0E3;     /* alias of blush-deep */
+  --sbf-berry: #3B2A30;
+  --sbf-pink: #EB417B;
+  --sbf-pink-deep: #BC0007;
+  --sbf-candy: #FAC6D4;
+  --sbf-bubblegum: #EB417B;
+  --sbf-blush: #FAC6D4;
+  --sbf-petal: #FAC6D4;
+  --sbf-blush-deep: #FDE8EE;
+  --sbf-cotton: #FDE8EE;
 
-  --sbf-cream: #FFECEF;      /* off-white page background */
-  --sbf-paper: #FFF9FA; /* 2026-11-21 shell, replaces pure white (colour system) */      /* white sections — the breathing room */
-  --sbf-ink: #4A4544;        /* owner (2026-10-10): warm charcoal for all text — was grey #616161, berry-brown #6E4448, deep berry #3B0A12 */
-  --sbf-ink-soft: #4A4544;
-  --sbf-line: #FFCCD1;       /* hairline borders */
+  --sbf-cream: #FFFFFF;
+  --sbf-paper: #FFFFFF;
+  --sbf-ink: #5E5857;
+  --sbf-ink-soft: #5E5857;
+  --sbf-line: #F2CCCD;
 
-  --sbf-coral: #FB6526;      /* Papaya punch (owner-supplied) — highlight words: 3.6 on white, keep them large */
-  --sbf-orange: #FB6526;     /* Papaya punch — bands, blocks (ink text 4.8; white only 3.6) */
-  --sbf-apricot: #FEE0D4;    /* apricot (colour system): badges, tags */
-  --sbf-yellow: #FB6526;     /* golden yellow — sampled from owner ref (säge); small pops: badge, starburst (ink text 10:1, never white) */
-  --sbf-wine: #C80014;       /* legacy name — Scarlet */
-  --sbf-burnt: #C80014;      /* legacy name — Scarlet */
+  --sbf-coral: #FC9389;
+  --sbf-orange: #FC9389;
+  --sbf-apricot: #FEDFDC;
+  --sbf-yellow: #F6DC4B;
+  --sbf-wine: #BC0007;
+  --sbf-burnt: #BC0007;
 
   --text-heading: var(--sbf-red);
   --text-body: var(--sbf-ink);
@@ -102,8 +112,8 @@
   --action-bg-hover: var(--sbf-red-deep);
 
   --focus-ring: var(--sbf-pink);
-  --state-disabled-fg: #4A4544; /* charcoal on pink mist, used with reduced opacity */
-  --state-disabled-bg: #F8DFE2;
+  --state-disabled-fg: var(--sbf-ink);
+  --state-disabled-bg: var(--sbf-blush);
 
   --font-display: "Silk Serif", "Cormorant Garamond", Georgia, serif;
   --font-deco: "Brolia", "Silk Serif", Georgia, serif;
@@ -179,9 +189,9 @@
   --border-width-bold: 3px;
 
   --shadow-none: none;
-  --shadow-soft: 0 2px 10px rgba(168, 10, 21, .06);
-  --shadow-card: 0 10px 30px -12px rgba(168, 10, 21, .16);
-  --shadow-lift: 0 18px 44px -16px rgba(168, 10, 21, .22);
+  --shadow-soft: 0 2px 10px rgba(188, 0, 7, .06);
+  --shadow-card: 0 10px 30px -12px rgba(188, 0, 7, .16);
+  --shadow-lift: 0 18px 44px -16px rgba(188, 0, 7, .22);
   --shadow-focus: 0 0 0 3px var(--sbf-pink);
 
   --ease-out: cubic-bezier(.2, .7, .25, 1);
@@ -300,11 +310,11 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   padding: 13px 26px;
   font-size: var(--text-label);
   -webkit-text-stroke: .045em currentColor; /* owner: slightly bolder button text — Brolia only ships one weight */
-  box-shadow: 0 6px 16px -6px rgba(42, 26, 29, .45);
+  box-shadow: 0 6px 16px -6px rgba(59, 42, 48, .45);
   transition: transform var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out);
 }
-.btn:hover { transform: translateY(-1px); box-shadow: 0 10px 22px -8px rgba(42, 26, 29, .5); }
-.btn:active { transform: translateY(0); box-shadow: 0 3px 8px -4px rgba(42, 26, 29, .45); }
+.btn:hover { transform: translateY(-1px); box-shadow: 0 10px 22px -8px rgba(59, 42, 48, .5); }
+.btn:active { transform: translateY(0); box-shadow: 0 3px 8px -4px rgba(59, 42, 48, .45); }
 .btn-sm { padding: 9px 18px; font-size: 13px; border-width: 2px; border-radius: 14px; }
 .btn-lg { padding: 17px 34px; font-size: var(--text-body-sm); border-radius: 20px; }
 
@@ -990,7 +1000,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   display: none;
   align-items: center;
   justify-content: center;
-  background: rgba(168, 10, 21, .28);
+  background: rgba(188, 0, 7, .28);
   backdrop-filter: blur(3px);
   padding: var(--space-6);
   z-index: 40;
@@ -1039,7 +1049,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 }
 .taped-photo .tape {
   position: absolute; top: -11px; left: 50%; transform: translateX(-50%) rotate(4deg);
-  width: 74px; height: 22px; background: rgba(248, 223, 226, .85); box-shadow: inset 0 0 0 1px rgba(168, 10, 21, .14);
+  width: 74px; height: 22px; background: rgba(248, 223, 226, .85); box-shadow: inset 0 0 0 1px rgba(188, 0, 7, .14);
 }
 .taped-photo .photo-mask { aspect-ratio: 4/5; border-radius: 0; }
 .taped-photo figcaption {
@@ -1182,7 +1192,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   border-radius: 50%;
   background: var(--sbf-berry); /* 2026-11-21 owner: "elevate, more contrast". Was papaya with charcoal text (2.7:1); deep berry takes pale pink (7.1) and white (10.4) */
   border: 4px solid var(--sbf-paper);
-  box-shadow: inset 0 0 0 7px var(--sbf-berry), inset 0 0 0 8px rgba(242, 196, 203, .55), 0 14px 30px -12px rgba(42, 26, 29, .55); /* fine inner ring + soft lift */
+  box-shadow: inset 0 0 0 7px var(--sbf-berry), inset 0 0 0 8px rgba(242, 196, 203, .55), 0 14px 30px -12px rgba(59, 42, 48, .55); /* fine inner ring + soft lift */
   display: grid;
   place-items: center;
 }
@@ -1215,7 +1225,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   .hero-photo.photo-mask.arch { grid-area: 1 / 1 / 4 / 2; }
   .hero-side { position: static; grid-column: 1; justify-self: start; align-self: start; max-width: 24ch; text-align: left; }
   .hero-side.left { grid-row: 2; margin-top: clamp(28px, 4vw, 64px); } /* owner: tucked up under the title, then given more breathing room above */
-  .hero-side.right { grid-row: 3; margin-top: .3em; margin-left: calc(32vw - var(--gutter-page)); /* owner: about half way across, then brought further left so it stays on the red */ text-shadow: 0 1px 12px rgba(42, 26, 29, .45); /* keeps white legible where it runs onto the pale photo */ max-width: none; text-align: left; white-space: nowrap; padding-bottom: clamp(40px, 5vw, 80px); } /* owner: same size and weight as the first tagline */
+  .hero-side.right { grid-row: 3; margin-top: .3em; margin-left: calc(32vw - var(--gutter-page)); /* owner: about half way across, then brought further left so it stays on the red */ text-shadow: 0 1px 12px rgba(59, 42, 48, .45); /* keeps white legible where it runs onto the pale photo */ max-width: none; text-align: left; white-space: nowrap; padding-bottom: clamp(40px, 5vw, 80px); } /* owner: same size and weight as the first tagline */
   .hero-side.right .script { display: block; font-size: 3.15em; /* keeps "Together." the same size now the line is smaller */ line-height: .9; margin-left: 1.7em; color: var(--sbf-petal); } /* own line, larger; owner: starts partly under "doing it", pale pink like the title */
   .spin-badge { left: auto; right: calc(var(--gutter-page) + var(--photo-inset) + var(--photo-w) / 2); transform: translate(50%, 50%); }
 }
@@ -1471,7 +1481,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 @media (min-width: 761px) { .hero-side.right { text-shadow: none; } .hero-side.right .script { color: var(--sbf-red); } }
 
 /* Spinning badge: tangerine with deep ink lettering (7.1) */
-.spin-badge { background: var(--sbf-orange); box-shadow: 0 14px 30px -12px rgba(42, 26, 29, .5); }
+.spin-badge { background: var(--sbf-orange); box-shadow: 0 14px 30px -12px rgba(59, 42, 48, .5); }
 .spin-badge text { fill: var(--sbf-ink-deep); }
 .spin-badge-mark { color: var(--sbf-ink-deep); }
 
@@ -1557,15 +1567,8 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 .btn-lg { min-height: 52px; padding: 0 30px; font-size: 15px; }
 
 /* Primary: the one solid button */
-.btn-primary, .founder-split-btn, .quote-banner-btn { background: var(--sbf-red); border-color: var(--sbf-red); color: var(--sbf-paper); }
-.btn-primary:hover, .founder-split-btn:hover, .quote-banner-btn:hover { background: var(--sbf-red-deep); border-color: var(--sbf-red-deep); color: var(--sbf-paper); }
 
 /* On red, fierce pink or deep blocks: white outline; primary becomes white */
-.section.tone-raspberry .btn, .section.tone-red .btn, .section.tone-fierce .btn, .card.tone-red .btn, .card.tone-fierce .btn, .ready .btn, .btn-onred, .btn-ghost.on-dark { background: transparent; border-color: var(--sbf-paper); color: var(--sbf-paper); }
-.section.tone-raspberry .btn:hover, .section.tone-red .btn:hover, .section.tone-fierce .btn:hover, .card.tone-red .btn:hover, .card.tone-fierce .btn:hover, .ready .btn:hover, .btn-onred:hover, .btn-ghost.on-dark:hover { background: var(--sbf-paper); border-color: var(--sbf-paper); color: var(--sbf-red); }
-.ready-signup .btn-onred, .section.tone-raspberry .btn-primary, .section.tone-fierce .btn-primary, .card.tone-fierce .btn-onred { background: var(--sbf-paper); border-color: var(--sbf-paper); color: var(--sbf-red); }
-.ready-signup .btn-onred:hover, .section.tone-raspberry .btn-primary:hover, .section.tone-fierce .btn-primary:hover { background: var(--sbf-candy); border-color: var(--sbf-candy); color: var(--sbf-red-deep); }
-.section.tone-raspberry .btn:focus-visible, .section.tone-red .btn:focus-visible, .section.tone-fierce .btn:focus-visible, .card.tone-red .btn:focus-visible, .card.tone-fierce .btn:focus-visible, .ready .btn:focus-visible { outline-color: var(--sbf-paper); }
 
 /* Colour system 2026-11-21: fierce pink, neon pink and the light tints in use */
 .section.tone-fierce { background: var(--sbf-fierce); color: var(--sbf-paper); }
@@ -1585,8 +1588,6 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 .empty-note { background: var(--sbf-mist); }
 .tag { background: var(--sbf-paper); }
 .site-footer::before { background: repeating-linear-gradient(90deg, var(--sbf-orange) 0 28px, var(--sbf-neon) 28px 56px, var(--sbf-cream) 56px 84px); }
-.section .ready-signup .btn-onred { background: var(--sbf-paper); border-color: var(--sbf-paper); color: var(--sbf-red); }  /* primary on red = white pill (beats .section.tone-raspberry .btn) */
-.section .ready-signup .btn-onred:hover { background: var(--sbf-candy); border-color: var(--sbf-candy); color: var(--sbf-red-deep); }
 /* Phone-width contrast fixes (2026-11-21 audit at 375px) */
 .nav-toggle { color: var(--sbf-red-deep); }                          /* 5.0 on pink, was 2.5 */
 .section.tone-mist h3 { color: var(--sbf-red-deep); }                /* 6.1 on mist */
@@ -1615,28 +1616,20 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
    readable (small text 4.5:1, large 3:1).
    =============================================================== */
 /* Buttons: solid primary uses Deep Red (white 6.06); Signal Red is too bright for small white text */
-.btn-primary, .founder-split-btn, .quote-banner-btn { background: var(--sbf-red-deep); border-color: var(--sbf-red-deep); }
-.btn-primary:hover, .founder-split-btn:hover, .quote-banner-btn:hover { background: #A3000E; border-color: #A3000E; }
 .tag.active { background: var(--sbf-red-deep); border-color: var(--sbf-red-deep); }
 
 /* Signup block: a Signal Red field, copy large and bold so white reads (4.05 at 19px bold) */
 .section.ready { background: var(--sbf-red); }
 .ready-copy { font-size: 19px; font-weight: 700; line-height: 1.45; }
-.section .ready-signup .btn-onred { color: var(--sbf-red-deep); }
 
 /* Sunday note card: a Hot Pink field, small text in near-black */
 .card.tone-fierce .card-eyebrow, .card.tone-fierce p { color: var(--sbf-ink-hot); }
-.card.tone-fierce .btn, .card.tone-fierce .btn-onred { background: var(--sbf-paper); border-color: var(--sbf-paper); color: var(--sbf-red-deep); }
-.card.tone-fierce .btn:hover { background: var(--sbf-ink-hot); border-color: var(--sbf-ink-hot); color: var(--sbf-paper); }
 
 /* Former hot-pink bands (Podcast hero, Read signup) become a light candy tint */
 .section.tone-fierce { background: var(--sbf-butter); color: var(--sbf-ink); }
 .section.tone-fierce h1, .section.tone-fierce h2, .section.tone-fierce h3 { color: var(--sbf-hot); }
 .section.tone-fierce .eyebrow, .section.tone-fierce em { color: var(--sbf-red-deep); }
 .section.tone-fierce .lede { color: var(--sbf-ink); }
-.section.tone-fierce .btn { background: transparent; border-color: var(--sbf-red-deep); color: var(--sbf-red-deep); }
-.section.tone-fierce .btn:hover, .section.tone-fierce .btn-primary { background: var(--sbf-red-deep); border-color: var(--sbf-red-deep); color: var(--sbf-paper); }
-.section.tone-fierce .btn:focus-visible { outline-color: var(--sbf-ink-deep); }
 
 /* Red cards and red bands that carry small text use Deep Red */
 .card.tone-red, .section.tone-red { background: var(--sbf-red-deep); }
@@ -1673,7 +1666,6 @@ figcaption { color: var(--sbf-red-deep); }
 /* Hot pink Sunday note card: white, large and bold; the "Free" label becomes a deep red pill */
 .card.tone-fierce p { color: #fff; font-size: 19px; font-weight: 700; line-height: 1.35; opacity: 1; }
 .card.tone-fierce .card-eyebrow { justify-self: start; align-self: start; width: max-content; background: var(--sbf-red-deep); color: #fff; padding: 6px 12px; border-radius: 999px; }
-.card.tone-fierce .btn:hover { background: var(--sbf-red-deep); border-color: var(--sbf-red-deep); color: #fff; }
 
 /* Small labels that sat on rose become deep red pills */
 .badge-pink { background: var(--sbf-red-deep); color: #fff; }
@@ -1720,11 +1712,60 @@ main figure figcaption { color: var(--sbf-red-deep); }
 .site-footer { border-top: 0; }
 .site-footer::before {
   top: auto; bottom: calc(100% - 1px); height: 20px; pointer-events: none;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='20' viewBox='0 0 68 20'%3E%3Cpath d='M0 18C13 18 21 1 34 1S55 18 68 18V20H0Z' fill='%23C80014'/%3E%3C/svg%3E") center bottom / 68px 20px repeat-x;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='20' viewBox='0 0 68 20'%3E%3Cpath d='M0 18C13 18 21 1 34 1S55 18 68 18V20H0Z' fill='%23BC0007'/%3E%3C/svg%3E") center bottom / 68px 20px repeat-x;
 }
 /* Clear rows at the tile's top and bottom stop a hairline appearing above the
    wave when the browser scales it; the wave overlaps the footer by 4px. */
 .site-footer::before {
   bottom: calc(100% - 4px); height: 24px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='24' viewBox='0 0 68 24'%3E%3Cpath d='M0 19C13 19 21 2 34 2S55 19 68 19V22H0Z' fill='%23C80014'/%3E%3C/svg%3E") center bottom / 68px 24px repeat-x;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='24' viewBox='0 0 68 24'%3E%3Cpath d='M0 19C13 19 21 2 34 2S55 19 68 19V22H0Z' fill='%23BC0007'/%3E%3C/svg%3E") center bottom / 68px 24px repeat-x;
 }
+
+/* ===============================================================
+   BRAND STYLE GUIDE V2 COLOURS (Dec 2026). White page, poster pink
+   sections, lipstick red voice, sunshine as the wink. Rules: small
+   white text only on lipstick red and deep ink; nothing under 24px on
+   fierce pink or vermilion; lipstick red on poster pink 24px+ only;
+   deep ink on coral and sunshine.
+   =============================================================== */
+/* Buttons. Containers choose the fill; every button turns deep ink on hover. */
+.btn, .btn-ghost.btn-sm, .ready-signup .btn-onred, .wavy-raspberry .btn-orange { background: var(--btn-bg, var(--lipstick-red-light)); border-color: transparent; color: var(--lipstick-red); }
+.btn-primary, .founder-split-btn, .quote-banner-btn { background: var(--btn-main-bg, var(--lipstick-red)); color: var(--btn-main-fg, #fff); }
+.btn:hover, .btn:active, .btn-ghost.btn-sm:hover, .ready-signup .btn-onred:hover, .wavy-raspberry .btn-orange:hover { background: var(--deep-ink); border-color: transparent; color: #fff; }
+.section.tone-blush, .section.tone-mist, .section.tone-fierce, .section.tone-petal, .section.tone-orange, .doors-section, .quote-banner-wrap { --btn-bg: #fff; }
+.section.tone-raspberry, .section.tone-red, .card.tone-red, .card.tone-fierce { --btn-bg: #fff; --btn-main-bg: #fff; --btn-main-fg: var(--lipstick-red); }
+.card { --btn-bg: var(--lipstick-red-light); }
+.card.tint-peach, .card.tint-salmon, .card.tone-red, .card.tone-fierce { --btn-bg: #fff; }
+.section.tone-raspberry .btn:focus-visible, .section.tone-red .btn:focus-visible, .card.tone-red .btn:focus-visible { outline-color: #fff; }
+
+/* Home */
+.hero-giant-wrap { background: var(--poster-pink); }
+.hero-side em { color: var(--deep-ink); }
+.spin-badge { background: var(--sunshine); }
+.spin-badge text { fill: var(--deep-ink); }
+.spin-badge-mark { color: var(--lipstick-red); }
+.statement-star { color: var(--coral); }
+.section.provocation { padding-bottom: var(--section-y); }
+.section.doors-section { background: var(--poster-pink-light); padding-top: var(--section-y); }
+.section.ready { background: var(--lipstick-red); }
+.starburst { background: var(--sunshine); color: var(--deep-ink); }
+.section.quote-banner-wrap { background-color: var(--poster-pink-light); }
+
+/* Sunday note card: fierce pink, so all text on it is 24px+; the label is a white pill */
+.card.tone-fierce p { font-size: 24px; font-weight: 600; line-height: 1.25; }
+.card.tone-fierce .card-title-stack { color: #fff; }
+.card.tone-fierce .card-eyebrow { background: #fff; color: var(--lipstick-red); }
+
+/* Inner pages */
+.section.tone-fierce h1, .section.tone-fierce h2, .section.tone-fierce h3 { color: var(--lipstick-red); }
+.section.tone-blush h3, .section.tone-blush .eyebrow, .section.tone-petal .eyebrow { color: var(--deep-ink); }
+.section.tone-orange, .section.tone-orange h1, .section.tone-orange h2, .section.tone-orange h3, .section.tone-orange h2 em { color: var(--deep-ink); }
+.section.tone-raspberry em, .section.tone-red em { color: var(--poster-pink); }
+.badge-pink { background: var(--coral); color: var(--deep-ink); }
+.badge-yellow { background: var(--sunshine); color: var(--deep-ink); }
+.footer-icon { color: var(--poster-pink); }
+/* Full-strength text where fading dropped it below 4.5:1 */
+.card p, .tab { opacity: 1; }
+.tab:not(.active) { color: var(--charcoal); }
+.dialog-close, .marquee.tone-pink { color: var(--deep-ink); }
+.hl-rasp { color: var(--fierce-pink); }   /* 3.8 on white, large type only */
