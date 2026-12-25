@@ -100,9 +100,14 @@ secondaries are a light tone, or white on a coloured ground (set through
 Rules: small white text only on lipstick red and deep ink; nothing under 24px
 on fierce pink or vermilion; lipstick red on poster pink 24px+ only; deep ink
 on coral and sunshine; no two brights touching.
-NOT yet applied from V2 (owner asked for colours only): Cormorant Garamond
-SemiBold headlines, uppercase h1/h2, Montserrat body, Anton 24px block buttons
-with 14px corners.
+TYPE AND BUTTONS (V2, applied Dec 2026; supersedes the Silk Serif, Nunito and
+outline-pill notes below): Cormorant Garamond 600 headlines, h1/h2 uppercase
+from CSS (never typed), .statement-title for sentence-case closing lines,
+Montserrat body, Anton poster type, Brolia for eyebrows and nav only. No
+text-stroke to fake bold. One button style, .btn: Anton 24px uppercase, 54px
+tall, 14px corners, no outline or shadow, deep ink on hover.
+Site differs from the V2 PDF in one way: the footer has a wavy edge (owner
+asked for it), not stripes.
 
 ## PALETTE v3 (2026-11-21, superseded)
 Owner-supplied: Signal Red #FD0019, Hot Pink #FF006C, Rose #FEA0AE,

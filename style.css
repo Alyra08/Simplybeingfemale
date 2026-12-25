@@ -1,17 +1,9 @@
-@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Anton&family=Mrs+Saint+Delafield&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Anton&family=Mrs+Saint+Delafield&display=swap");
 
 @font-face {
   font-family: "Brolia";
   src: url("fonts/BroliaRegular.otf") format("opentype");
   font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Silk Serif";
-  src: url("fonts/SilkSerif-ExtraLight.otf") format("opentype");
-  font-weight: 200;
   font-style: normal;
   font-display: swap;
 }
@@ -115,12 +107,12 @@
   --state-disabled-fg: var(--sbf-ink);
   --state-disabled-bg: var(--sbf-blush);
 
-  --font-display: "Silk Serif", "Cormorant Garamond", Georgia, serif;
-  --font-deco: "Brolia", "Silk Serif", Georgia, serif;
-  --font-numeral: "Silk Serif", "Cormorant Garamond", Georgia, serif; /* chunky soft serif — big stat numbers only */
+  --font-display: "Cormorant Garamond", Georgia, serif; /* V2: SemiBold 600 for every headline */
+  --font-deco: "Brolia", "Montserrat", system-ui, sans-serif; /* V2: eyebrows and navigation only */
+  --font-numeral: "Cormorant Garamond", Georgia, serif;
   --font-punch: "Anton", Impact, "Arial Narrow", sans-serif; /* chunky condensed caps — one punch word per section */
   --font-script: "Mrs Saint Delafield", "Brush Script MT", cursive; /* handwritten accent — one word at a time */
-  --font-body: "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --text-hero: clamp(40px, 8vw, 100px);
   --text-display: clamp(32px, 5.5vw, 68px);
@@ -146,7 +138,7 @@
   --tracking-deco: 0.16em;
   --tracking-micro: 0.22em;
 
-  --weight-light: 400;
+  --weight-display: 600;
   --weight-regular: 400;
   --weight-semibold: 600;
   --weight-bold: 700;
@@ -227,7 +219,7 @@ body {
 
 h1, h2, h3, h4 {
   font-family: var(--font-display);
-  font-weight: var(--weight-light);
+  font-weight: var(--weight-display);
   color: var(--text-heading);
   letter-spacing: var(--tracking-display);
   line-height: var(--leading-display);
@@ -291,63 +283,6 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 .eyebrow.center { justify-content: center; }
 
 /* Buttons — the brand's only shape is a pill in Brolia caps */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-2);
-  font-family: var(--font-deco);
-  letter-spacing: var(--tracking-deco);
-  text-transform: uppercase;
-  border-radius: 18px;
-  cursor: pointer;
-  text-decoration: none;
-  white-space: nowrap;
-  line-height: 1;
-  border-style: solid;
-  border-width: 3px;
-  border-color: transparent; /* owner: plain buttons, no outline, slight drop shadow (replaced the white-border sticker look) */
-  padding: 13px 26px;
-  font-size: var(--text-label);
-  -webkit-text-stroke: .045em currentColor; /* owner: slightly bolder button text — Brolia only ships one weight */
-  box-shadow: 0 6px 16px -6px rgba(59, 42, 48, .45);
-  transition: transform var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out);
-}
-.btn:hover { transform: translateY(-1px); box-shadow: 0 10px 22px -8px rgba(59, 42, 48, .5); }
-.btn:active { transform: translateY(0); box-shadow: 0 3px 8px -4px rgba(59, 42, 48, .45); }
-.btn-sm { padding: 9px 18px; font-size: 13px; border-width: 2px; border-radius: 14px; }
-.btn-lg { padding: 17px 34px; font-size: var(--text-body-sm); border-radius: 20px; }
-
-.btn-primary { background: var(--sbf-red); color: var(--sbf-paper); border-color: transparent; }
-.btn-primary:hover { background: var(--sbf-red-deep); }
-
-.btn-secondary { background: var(--sbf-blush); color: var(--sbf-red); border-color: transparent; }
-.btn-secondary:hover { background: var(--sbf-blush-deep); }
-
-.btn-outline { background: var(--sbf-paper); color: var(--sbf-red); border-color: transparent; }
-.btn-outline:hover { background: var(--sbf-red); color: var(--sbf-paper); }
-.btn-orange { background: var(--sbf-orange); color: var(--sbf-paper); border-color: transparent; -webkit-text-stroke: .045em currentColor; } /* owner: orange button with white writing */
-.btn-orange:hover { background: var(--sbf-red); color: var(--sbf-paper); }
-
-.btn-ghost { background: transparent; color: var(--sbf-red); border-color: transparent; box-shadow: none; }
-.btn-ghost:hover { background: var(--sbf-blush); color: var(--sbf-red); box-shadow: none; }
-.btn-ghost:active { transform: none; box-shadow: none; }
-/* Small card buttons (See dates / Enquire / Read): always the pale-pink pill
-   (owner: "make it like this all the time"), a touch larger and heavier,
-   papaya text (owner: "remove the swirl but make the text orange"). */
-.btn-ghost.btn-sm {
-  background: var(--sbf-blush);
-  color: var(--sbf-ink); /* owner: charcoal grey writing (was red, before that papaya) */
-  font-size: 15px;
-  -webkit-text-stroke: .055em currentColor;
-  padding: 11px 21px;
-  border-radius: 16px;
-}
-.btn-ghost.btn-sm:hover { background: var(--sbf-blush-deep); color: var(--sbf-ink); }
-
-.btn-onred { background: var(--sbf-paper); color: var(--sbf-red); border-color: transparent; }
-.btn-onred:hover { background: var(--sbf-blush); }
-
 .btn-block { width: 100%; }
 
 .btn-row { display: flex; gap: var(--space-3); flex-wrap: wrap; }
@@ -501,7 +436,6 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   font-size: 34px;
   line-height: 1;
   letter-spacing: -0.02em;
-  -webkit-text-stroke: .016em currentColor;
   color: var(--sbf-red);
   margin-bottom: 10px;
 }
@@ -683,7 +617,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 /* Two-up layout */
 .two-up {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: var(--cols, minmax(0, 1fr) minmax(0, 1fr));
   gap: clamp(28px, 5vw, 72px);
   align-items: center;
 }
@@ -775,14 +709,14 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 .card.tone-red .card-eyebrow { color: var(--sbf-cream); }
 .card-title {
   font-family: var(--font-display);
-  font-weight: var(--weight-light);
+  font-weight: var(--weight-display);
   font-size: var(--text-h3);
   line-height: var(--leading-snug);
   letter-spacing: var(--tracking-display);
   color: var(--sbf-red);
 }
 .card.tone-red .card-title { color: var(--sbf-blush); }
-.card-title-stack { font-family: var(--font-display); font-weight: 400; font-size: clamp(40px, 4.2vw, 56px); line-height: .92; letter-spacing: -0.03em; color: var(--sbf-petal); -webkit-text-stroke: .035em currentColor; } /* owner: bolder; same font as the "Simply being female" hero title, slightly larger, pale pink like the hero title (was white; before that chunky Fraunces) */
+.card-title-stack { font-family: var(--font-display); font-weight: 400; font-size: clamp(40px, 4.2vw, 56px); line-height: .92; letter-spacing: -0.03em; color: var(--sbf-petal); } /* owner: bolder; same font as the "Simply being female" hero title, slightly larger, pale pink like the hero title (was white; before that chunky Fraunces) */
 .card.tone-red .card-title-stack { color: var(--sbf-petal); }
 .card-body p { font-size: var(--text-body-sm); line-height: var(--leading-body); opacity: .85; }
 .card-footer { margin-top: auto; padding-top: var(--space-3); }
@@ -827,8 +761,6 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 .wavy-raspberry .wavy-squiggle.inner { --wave-color: var(--sbf-orange); --wave-len: 200; --wave-amp: 16; --wave-stroke: 6.5; --wave-radius: 30; inset: calc(-1px * (var(--wave-amp) + var(--wave-stroke) / 2)); }
 @media (max-width: 640px) { .wavy-raspberry .wavy-squiggle.inner { --wave-len: 140; --wave-amp: 10; --wave-stroke: 5; } }
 .wavy-raspberry .heading-orange { color: var(--sbf-orange); } /* owner: heading back to papaya to match the swirl */
-.wavy-raspberry .btn-orange { background: var(--sbf-paper); color: var(--sbf-orange); } /* owner: white button with orange writing on the pink card */
-.wavy-raspberry .btn-orange:hover { background: var(--sbf-orange); color: var(--sbf-paper); }
 .wavy-card-inner { position: relative; z-index: 1; padding: clamp(30px, 7%, 58px); }
 .wavy-card-inner > p:only-child { /* the single quote line (Contact); multi-element cards keep normal text styles */
   font-family: var(--font-body);
@@ -864,7 +796,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   cursor: pointer;
   text-align: left;
   font-family: var(--font-display);
-  font-weight: var(--weight-light);
+  font-weight: var(--weight-display);
   font-size: var(--text-h3);
   color: var(--sbf-red);
   letter-spacing: var(--tracking-display);
@@ -1021,7 +953,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   border: none; background: var(--sbf-blush); color: var(--sbf-red); cursor: pointer; font-size: 16px; line-height: 1;
 }
 .dialog-box h2 {
-  font-family: var(--font-display); font-weight: var(--weight-light); font-size: var(--text-h2);
+  font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-h2);
   color: var(--sbf-red); letter-spacing: var(--tracking-display); line-height: var(--leading-snug);
 }
 .dialog-body { font-size: var(--text-body-md); line-height: var(--leading-body); color: var(--text-body); }
@@ -1061,7 +993,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 .checklist { border-radius: var(--radius-md); padding: var(--space-6); display: grid; gap: var(--space-4); }
 .checklist.tone-paper { background: var(--sbf-paper); color: var(--text-body); box-shadow: var(--shadow-card); }
 .checklist.tone-blush { background: var(--sbf-blush); color: var(--sbf-red); box-shadow: var(--shadow-card); }
-.checklist-title { font-family: var(--font-display); font-weight: var(--weight-light); font-size: var(--text-h3); font-style: italic; color: var(--sbf-red); }
+.checklist-title { font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-h3); font-style: italic; color: var(--sbf-red); }
 .checklist ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
 .checklist li { display: flex; gap: var(--space-3); align-items: baseline; font-size: var(--text-body-sm); line-height: var(--leading-snug); }
 .checklist li::before { content: "✓"; color: var(--sbf-red); flex: 0 0 auto; }
@@ -1115,8 +1047,6 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 .section.tone-rose h1, .section.tone-rose h2, .section.tone-rose h3 { color: var(--sbf-ink); }
 .section.tone-coral h3 { color: var(--sbf-ink); }
 
-.btn-ghost.on-dark { color: var(--sbf-paper); }
-.btn-ghost.on-dark:hover { background: rgba(255, 255, 255, .16); color: var(--sbf-paper); }
 
 /* Handwritten accent word — one at a time */
 .script {
@@ -1151,8 +1081,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   font-size: clamp(48px, 12vw, 196px); /* owner: cut by a third, then "take up more space" — now between (was 60 / 14.5vw / 236) */
   line-height: .84;
   letter-spacing: -0.035em;
-  color: var(--sbf-petal); /* owner tried orange, reverted to pale pink */
-  -webkit-text-stroke: .012em currentColor; /* owner: slightly more weight — Silk Serif only ships ExtraLight */
+  color: var(--sbf-petal); /* owner tried orange, reverted to pale pink */ /* owner: slightly more weight — Silk Serif only ships ExtraLight */
   text-align: center;
   white-space: nowrap;
 }
@@ -1204,7 +1133,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   letter-spacing: .18em;
   text-transform: uppercase;
 }
-.spin-badge-mark { font-family: var(--font-display); font-style: italic; font-size: 34px; color: var(--sbf-paper); letter-spacing: .02em; -webkit-text-stroke: .02em currentColor; }
+.spin-badge-mark { font-family: var(--font-display); font-style: italic; font-size: 34px; color: var(--sbf-paper); letter-spacing: .02em; }
 @keyframes sbf-spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .spin-badge svg { animation: none; } }
 @media (max-width: 760px) {
@@ -1258,12 +1187,11 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   letter-spacing: var(--tracking-deco);
   text-transform: uppercase;
   color: var(--sbf-red); /* owner: red (was pink) */
-  -webkit-text-stroke: .02em currentColor;
 }
 /* owner (2026-10-10): every small caps label ("Hello beautiful human beings |
    welcome home", "Why we're here", card labels like "Monthly") is one size and
    the charcoal text grey, slightly bolder; on red/raspberry blocks it stays light. */
-.eyebrow, .card-eyebrow, .founder-eyebrow { font-size: 13px; color: var(--sbf-ink); -webkit-text-stroke: .02em currentColor; }
+.eyebrow, .card-eyebrow, .founder-eyebrow { font-size: 13px; color: var(--sbf-ink); }
 .section.tone-raspberry .eyebrow, .section.tone-red .eyebrow, .eyebrow.on-blush, .card.tone-red .card-eyebrow { color: var(--sbf-cream); }
 .founder-split-title {
   margin: 0;
@@ -1273,15 +1201,12 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   text-transform: uppercase; /* owner: same look as "Are you ready to be" — Silk Serif caps */
   letter-spacing: .02em;
   color: var(--sbf-pink-deep); /* owner: "NOW I'M HOLDING THE DOOR." in dark strawberry pink (was red); first line stays orange (.lower) */
-  -webkit-text-stroke: .016em currentColor;
 }
 .founder-split-title em { font-style: normal; }
 .founder-split-title .caps { letter-spacing: inherit; }
 .founder-split-title .lower { text-transform: none; letter-spacing: -0.005em; color: var(--sbf-orange); } /* owner: first line in normal case, rest in caps */
 .founder-star { display: inline-block; width: .8em; height: .8em; margin-left: .18em; vertical-align: .3em; color: var(--sbf-red); -webkit-text-stroke: 0; transform: rotate(8deg); } /* owner: a red ✦ star just after "first." */
 .founder-split-body { margin: 0; max-width: 46ch; font-size: var(--text-body-md); line-height: 1.7; color: var(--sbf-ink); }
-.founder-split-btn { background: var(--sbf-red); color: var(--sbf-paper); border-color: transparent; -webkit-text-stroke: .045em currentColor; } /* owner: red button with white writing */
-.founder-split-btn:hover { background: var(--sbf-red-deep); color: var(--sbf-paper); }
 @media (max-width: 860px) {
   .founder-split { grid-template-columns: 1fr; min-height: 0; }
   .founder-split-photo { height: min(110vw, 460px); width: auto; justify-self: stretch; }
@@ -1298,8 +1223,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   line-height: 1.3;
   letter-spacing: -0.01em;
   max-width: 30ch;
-  color: var(--sbf-ink);
-  -webkit-text-stroke: .016em currentColor; /* owner: slightly bolder — Silk Serif only ships ExtraLight */
+  color: var(--sbf-ink); /* owner: slightly bolder — Silk Serif only ships ExtraLight */
 }
 .hl-cherry { color: var(--sbf-red); }
 .hl-rasp { color: var(--sbf-bubblegum); } /* rose blush on white 4.3 */
@@ -1327,8 +1251,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   font-family: var(--font-display);
   font-size: clamp(38px, 5.1vw, 72px); /* 2026-11-21 owner: slightly larger again (was 34-64px) */
   text-transform: uppercase;
-  letter-spacing: .02em;
-  -webkit-text-stroke: .016em currentColor; /* owner: slightly more weight — Silk Serif only ships ExtraLight, so thicken with a stroke rather than faux bold */
+  letter-spacing: .02em; /* owner: slightly more weight — Silk Serif only ships ExtraLight, so thicken with a stroke rather than faux bold */
 }
 .ready-title .punch {
   font-family: var(--font-punch);
@@ -1361,8 +1284,7 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
   font-family: var(--font-display);
   font-size: clamp(32px, 4.2vw, 64px);
   text-transform: uppercase;
-  letter-spacing: .01em;
-  -webkit-text-stroke: .016em currentColor; /* same weight lift as "Are you ready" */
+  letter-spacing: .01em; /* same weight lift as "Are you ready" */
 }
 .quote-banner-title .punch {
   font-family: var(--font-punch);
@@ -1373,16 +1295,12 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 }
 .quote-banner-side { display: grid; gap: var(--space-6); justify-items: start; }
 .quote-banner-copy { color: var(--sbf-paper); font-size: clamp(18px, 1.4vw, 21px); font-weight: 600; line-height: 1.6; max-width: 40ch; margin: 0; }
-.quote-banner-btn { background: var(--sbf-paper); color: var(--sbf-ink); } /* owner: same shape as the rest of the site (shared .btn .btn-lg) — was a custom oversized pill */
-.quote-banner-btn:hover { color: var(--sbf-red); }
 @media (max-width: 860px) {
   .quote-banner { grid-template-columns: 1fr; text-align: center; }
   .quote-banner-side { justify-items: center; }
   .quote-banner-copy { margin: 0 auto; }
 }
 .ready-signup { display: flex; flex-wrap: wrap; gap: var(--space-3); width: 100%; max-width: 480px; }
-.ready-signup .btn-onred { background: var(--sbf-candy); color: var(--sbf-red); justify-content: center; text-align: center; -webkit-text-stroke: .045em currentColor; } /* owner: pink like "heard?" with red writing, text slightly bolder (Brolia only ships one weight) */
-.ready-signup .btn-onred:hover { background: var(--sbf-paper); color: var(--sbf-red); }
 .ready-signup input[type="email"] {
   flex: 1 1 220px;
   padding: 9px 18px; /* 2026-11-21 owner: slimmer field (was 14px 20px) */
@@ -1420,9 +1338,9 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 }
 .starburst .rule { width: 34px; height: 1px; background: currentColor; opacity: .7; }
 .starburst small { font-family: var(--font-deco); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; }
-.heading-orange { font-family: var(--font-display); font-size: clamp(34px, 4vw, 60px); line-height: 1.02; color: var(--sbf-orange); -webkit-text-stroke: .016em currentColor; } /* owner: shared spec for orange section headings ("We refuse to stay small.", "Four doors, no gatekeepers.") — same size, weight and orange as "I left the room first." */
+.heading-orange { font-family: var(--font-display); font-size: clamp(34px, 4vw, 60px); line-height: 1.02; color: var(--sbf-orange); } /* owner: shared spec for orange section headings ("We refuse to stay small.", "Four doors, no gatekeepers.") — same size, weight and orange as "I left the room first." */
 .heading-orange em { color: inherit; }
-.doors-grid .card-title:not(.card-title-stack) { font-family: var(--font-display); font-size: clamp(26px, 2.8vw, 40px); line-height: 1.02; color: var(--sbf-red); -webkit-text-stroke: .016em currentColor; } /* owner: card titles (The circle / Topics / The podcast) on the same size + weight spec, in red */
+.doors-grid .card-title:not(.card-title-stack) { font-family: var(--font-display); font-size: clamp(26px, 2.8vw, 40px); line-height: 1.02; color: var(--sbf-red); } /* owner: card titles (The circle / Topics / The podcast) on the same size + weight spec, in red */
 
 /* ---------------------------------------------------------------
    2026-11-21 review pass: new home sections, Read filters,
@@ -1501,8 +1419,6 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 .empty-note { background: var(--sbf-blush-deep); }
 
 /* Signup block on red: white button with red text, tangerine starburst */
-.ready-signup .btn-onred { background: var(--sbf-paper); color: var(--sbf-red); }
-.ready-signup .btn-onred:hover { background: var(--sbf-orange); color: var(--sbf-ink-deep); }
 .starburst { background: var(--sbf-orange); color: var(--sbf-ink-deep); }
 
 /* Quote banner: tangerine with deep ink (7.1) */
@@ -1510,8 +1426,6 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 .quote-banner-title { color: var(--sbf-ink-deep); }
 .quote-banner-title .punch { color: var(--sbf-ink-deep); }
 .quote-banner-copy { color: var(--sbf-ink-deep); }
-.quote-banner-btn { background: var(--sbf-red); color: var(--sbf-paper); }
-.quote-banner-btn:hover { background: var(--sbf-red-deep); color: var(--sbf-paper); }
 
 /* Closing band on white so it doesn't merge with the pink canvas */
 .section.closing-seat { background: var(--sbf-paper); }
@@ -1523,8 +1437,6 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 /* Contrast fixes from the page-by-page audit (small text needs 4.5:1) */
 .nav-link:hover, .nav-link.active { color: var(--sbf-red-deep); }            /* 5.0 on pink */
 .belief-num { color: var(--sbf-red-deep); }
-.btn-secondary { background: var(--sbf-paper); color: var(--sbf-red); }     /* 5.5 */
-.btn-secondary:hover { background: var(--sbf-blush-deep); color: var(--sbf-red-deep); }
 .tag.active { color: var(--sbf-paper); }                                     /* 5.5 */
 .badge-pink { background: var(--sbf-blush); color: var(--sbf-red-deep); }   /* 5.0 */
 .badge-yellow { color: var(--sbf-ink-deep); }                                /* 7.1 */
@@ -1538,33 +1450,6 @@ main { overflow-x: clip; } /* stops tilted/offset decorations causing sideways s
 .provocation-line { font-family: var(--font-punch); font-weight: 400; text-transform: uppercase; font-size: clamp(44px, 7.6vw, 112px); line-height: .9; letter-spacing: .005em; max-width: 14ch; color: var(--sbf-red); -webkit-text-stroke: 0; }
 .provocation-line em { display: block; font-style: normal; color: transparent; -webkit-text-stroke: max(1.5px, .018em) var(--sbf-red); margin-top: .08em; }
 
-/* ===============================================================
-   2026-11-21 BUTTONS: the outline pill (owner chose option 2 on the
-   button page; spec lives in the brand style guide, Button component).
-   One solid lipstick-red primary per view; everything else a 1.5px
-   outline that fills on hover. Nunito Sans 700, sentence case, no
-   shadow, no faux-bold stroke. Replaces every earlier .btn look.
-   =============================================================== */
-.btn, .btn-ghost.btn-sm, .ready-signup .btn-onred, .founder-split-btn, .btn-orange, .wavy-raspberry .btn-orange {
-  font-family: var(--font-body);
-  font-weight: 700;
-  font-size: 14px;
-  letter-spacing: .04em;
-  text-transform: none;
-  -webkit-text-stroke: 0;
-  border-radius: 999px;
-  border: 1.5px solid var(--sbf-red-deep);
-  background: transparent;
-  color: var(--sbf-red-deep);           /* 5.0 on poster pink, 7.3 on shell */
-  min-height: 44px;
-  padding: 0 24px;
-  box-shadow: none;
-}
-.btn:hover, .btn-ghost.btn-sm:hover, .btn-orange:hover, .wavy-raspberry .btn-orange:hover { background: var(--sbf-red-deep); border-color: var(--sbf-red-deep); color: var(--sbf-paper); transform: none; box-shadow: none; }
-.btn:active { transform: none; box-shadow: none; }
-.btn:focus-visible { outline: 3px solid var(--sbf-ink-deep); outline-offset: 3px; box-shadow: none; }
-.btn-sm, .btn-ghost.btn-sm { min-height: 36px; padding: 0 18px; font-size: 13px; }
-.btn-lg { min-height: 52px; padding: 0 30px; font-size: 15px; }
 
 /* Primary: the one solid button */
 
@@ -1729,14 +1614,12 @@ main figure figcaption { color: var(--sbf-red-deep); }
    deep ink on coral and sunshine.
    =============================================================== */
 /* Buttons. Containers choose the fill; every button turns deep ink on hover. */
-.btn, .btn-ghost.btn-sm, .ready-signup .btn-onred, .wavy-raspberry .btn-orange { background: var(--btn-bg, var(--lipstick-red-light)); border-color: transparent; color: var(--lipstick-red); }
+.btn { background: var(--btn-bg, var(--lipstick-red-light)); color: var(--lipstick-red); }
 .btn-primary, .founder-split-btn, .quote-banner-btn { background: var(--btn-main-bg, var(--lipstick-red)); color: var(--btn-main-fg, #fff); }
-.btn:hover, .btn:active, .btn-ghost.btn-sm:hover, .ready-signup .btn-onred:hover, .wavy-raspberry .btn-orange:hover { background: var(--deep-ink); border-color: transparent; color: #fff; }
 .section.tone-blush, .section.tone-mist, .section.tone-fierce, .section.tone-petal, .section.tone-orange, .doors-section, .quote-banner-wrap { --btn-bg: #fff; }
 .section.tone-raspberry, .section.tone-red, .card.tone-red, .card.tone-fierce { --btn-bg: #fff; --btn-main-bg: #fff; --btn-main-fg: var(--lipstick-red); }
 .card { --btn-bg: var(--lipstick-red-light); }
 .card.tint-peach, .card.tint-salmon, .card.tone-red, .card.tone-fierce { --btn-bg: #fff; }
-.section.tone-raspberry .btn:focus-visible, .section.tone-red .btn:focus-visible, .card.tone-red .btn:focus-visible { outline-color: #fff; }
 
 /* Home */
 .hero-giant-wrap { background: var(--poster-pink); }
@@ -1769,3 +1652,51 @@ main figure figcaption { color: var(--sbf-red-deep); }
 .tab:not(.active) { color: var(--charcoal); }
 .dialog-close, .marquee.tone-pink { color: var(--deep-ink); }
 .hl-rasp { color: var(--fierce-pink); }   /* 3.8 on white, large type only */
+
+/* ===============================================================
+   BRAND STYLE GUIDE V2 TYPOGRAPHY AND BUTTONS (Dec 2026)
+   =============================================================== */
+h1, h2, h3, h4, .card-title, .statement-big, .ready-title span, .quote-banner-title span, .founder-split-title, .heading-orange, .hero-giant, .closing-seat-title { font-weight: var(--weight-display); }
+/* h1 and h2 are capitals from the style, never typed; h3 and statements stay sentence case */
+h1, h2 { text-transform: uppercase; letter-spacing: .01em; }
+.hero-giant { text-transform: none; letter-spacing: -.035em; }
+.statement-title, .closing-seat-title { font-size: var(--text-display); line-height: 1.04; text-transform: none; letter-spacing: -.01em; }
+.prose h2 { text-transform: none; letter-spacing: 0; }
+.ready-title .punch, .quote-banner-title .punch, .provocation-line { font-weight: 400; }
+
+/* The poster button: a solid block in Anton. Colours come from the V2 colour
+   block above (--btn-bg, --btn-main-bg). One size everywhere. */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: 54px; padding: 0 24px;
+  border: 0; border-radius: 14px; box-shadow: none;
+  font-family: var(--font-punch); font-weight: 400; font-size: 24px; line-height: 1; letter-spacing: .01em; text-transform: uppercase;
+  text-decoration: none; text-align: center; white-space: nowrap; cursor: pointer;
+  transition: background-color .18s ease, color .18s ease, transform .18s ease;
+}
+.btn:hover, .btn:active { background: var(--deep-ink); color: #fff; }
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: none; }
+.btn:focus-visible { outline: 3px solid var(--deep-ink); outline-offset: 3px; box-shadow: none; }
+.section.tone-raspberry .btn:focus-visible, .section.tone-red .btn:focus-visible, .card.tone-red .btn:focus-visible { outline-color: #fff; }
+@media (prefers-reduced-motion: reduce) { .btn:hover { transform: none; } }
+/* Cormorant's default figures are old-style (its 1 reads as an I) */
+h1, h2, h3, .type-cover-num, .statement-big { font-variant-numeric: lining-nums; }
+/* Clear the long tail of the italic f in the hero */
+@media (min-width: 761px) { .hero-side.left { margin-top: clamp(64px, 7vw, 112px); } }
+/* Phones: room for the 24px header button beside the logo and menu icon */
+@media (max-width: 600px) {
+  .nav-utility-actions { gap: 6px; }
+  .nav-cta { padding: 0 14px; }
+}
+@media (max-width: 359px) { .nav-cta { padding: 0 10px; font-size: 20px; } }
+/* Stacked intro photos stay a sensible size on phones */
+@media (max-width: 800px) { .two-up > .photo-mask { max-width: 340px; width: 100%; justify-self: center; } }
+@media (max-width: 359px) {
+  .nav-utility { padding-inline: 12px; column-gap: 8px; }
+  .nav-toggle { width: 36px; padding-inline: 0; }
+  .quote-banner { padding-inline: 0; }
+  .quote-banner-title span { font-size: 27px; }
+  .quote-banner-title .punch { font-size: 31px; }
+}
+@media (max-width: 359px) { .quote-banner { grid-template-columns: minmax(0, 1fr); } .quote-banner-btn { padding: 0 14px; font-size: 20px; } }
