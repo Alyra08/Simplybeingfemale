@@ -1705,7 +1705,7 @@ h1, h2, h3, .type-cover-num, .statement-big { font-variant-numeric: lining-nums;
    full width of the hero. #F4DBDB is the exact, flat background of the photo
    file, so its edges disappear; the photo keeps its place but loses the arch.
    If the photo is ever swapped, re-sample this colour. */
-.hero-giant-wrap { --hero-ground: #F4DBDB; background: var(--hero-ground) url("assets/imagery/confetti-hero.svg?v=3") left top / 1512px 1008px; }
+.hero-giant-wrap { --hero-ground: #F4DBDB; background: var(--hero-ground) url("assets/imagery/confetti-hero.svg?v=4") right top / 100% auto no-repeat; }
 .hero-photo.photo-mask.arch {
   border-radius: 0;
   background: none;
@@ -1714,8 +1714,8 @@ h1, h2, h3, .type-cover-num, .statement-big { font-variant-numeric: lining-nums;
   -webkit-mask-composite: source-in;
   mask-composite: intersect;
 }
-/* A clear patch behind the small taglines so no confetti sits under them */
-.hero-side.left, .hero-side.right { background: var(--hero-ground); box-shadow: 0 0 14px 12px var(--hero-ground); }
+/* Owner: full around the founder, feathering out to almost nothing by the words. The clear zones are drawn into the SVGs. */
+@media (max-width: 760px) { .hero-giant-wrap { background: var(--hero-ground) url("assets/imagery/confetti-hero-phone.svg?v=1") center bottom / 800px 900px no-repeat; } }
 @media (min-width: 761px) { .hero-photo.photo-mask.arch { align-self: end; } .hero-side.right { padding-bottom: 0; margin-bottom: clamp(40px, 5vw, 80px); } }
 @media (max-width: 760px) {
   /* Taglines first, photo at the base of the hero, so its crop meets the section edge */

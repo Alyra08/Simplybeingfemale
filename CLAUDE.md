@@ -501,4 +501,4 @@ earlier wrong direction — now corrected). No purple or mustard/gold as
 actual hues. No hedging or "warm and gentle" copy voice.
 
 ## HOME HERO CONFETTI (owner, 2026-12-25)
-The confetti behind the founder runs the full width of the hero (`assets/imagery/confetti-hero.svg`, seamless tile). The hero ground is `#F4DBDB`, the exact flat background of the portrait file, so the photo blends in with no arch or visible edge. Keep the founder on the right on desktop. On phones the order is title, taglines, photo. If the portrait is swapped, re-sample the ground colour.
+The confetti behind the founder runs the full width of the hero (`assets/imagery/confetti-hero.svg`, scales with page width; `confetti-hero-phone.svg` at 760px and below). The hero ground is `#F4DBDB`, the exact flat background of the portrait file, so the photo blends in with no arch or visible edge. Keep the founder on the right on desktop. On phones the order is title, taglines, photo. If the portrait is swapped, re-sample the ground colour. Owner wants it full around the founder, feathering out to almost nothing by the words: keep the title and taglines clear of confetti.
